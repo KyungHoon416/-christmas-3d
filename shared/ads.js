@@ -72,4 +72,4 @@ export const AD_EVENTS = ['ad_banner_view', 'ad_slot_visible', 'ad_slot_interact
 
 // Google AdSense publisher id for the normal (2D) web page only, e.g. 'ca-pub-1234567890123456'.
 // Used for site verification (<head> script + ads.txt). Empty = disabled.
-export const ADSENSE_CLIENT = '';
+export const ADSENSE_CLIENT = 'ca-pub-4004046235562178';
